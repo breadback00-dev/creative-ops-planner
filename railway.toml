@@ -1,0 +1,11 @@
+[deploy]
+# Increase request timeout to 120 s (default is 30 s, insufficient for AI generation)
+healthcheckPath    = "/api/v1/health"
+healthcheckTimeout = 30
+restartPolicyType  = "ON_FAILURE"
+restartPolicyMaxRetries = 3
+
+[environments.production]
+# Production environment variables are set in the Railway dashboard.
+# Required: PORT, SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, ANTHROPIC_API_KEY, CORS_ORIGIN
+# Optional: SENTRY_DSN, POSTHOG_API_KEY

@@ -1,0 +1,335 @@
+=== AI RAW RESPONSE ===
+{
+  "summary": "Vanta Studio requires a comprehensive brand identity and launch campaign for their new artist management arm, targeting both emerging artists and industry partners across electronic, neo-soul, and experimental music genres. The project spans 10 weeks with a £28,000 budget and a team of five, covering visual identity, brand guidelines, a social media launch campaign across Instagram and LinkedIn, press kit design, and a one-page website. The tone must feel credible, culturally informed, and underground — avoiding corporate or mainstream aesthetics.",
+  "brief_quality_score": 72,
+  "phases": [
+    {
+      "name": "Discovery & Strategy",
+      "description": "Deep-dive into Vanta Studio's existing brand equity, competitive landscape, target audiences, and cultural positioning. Establish strategic foundations before any creative work begins.",
+      "order_index": 0,
+      "duration_days": 10,
+      "tasks": [
+        {
+          "title": "Stakeholder kick-off workshop",
+          "description": "Facilitate a structured workshop with Vanta Studio leadership to uncover brand values, competitive differentiators, artist personas, and industry partner expectations. Document all outputs.",
+          "role": "Creative Director",
+          "estimated_hours": 6,
+          "order_index": 0
+        },
+        {
+          "title": "Competitive landscape audit",
+          "description": "Research and analyse 8–10 comparable artist management brands and music industry identities globally. Identify visual and tonal white space Vanta can own.",
+          "role": "Strategist",
+          "estimated_hours": 10,
+          "order_index": 1
+        },
+        {
+          "title": "Audience persona development",
+          "description": "Define two primary audience personas: emerging artists (electronic, neo-soul, experimental) and industry partners (labels, bookers, press). Map their values, touchpoints, and credibility signals.",
+          "role": "Strategist",
+          "estimated_hours": 8,
+          "order_index": 2
+        },
+        {
+          "title": "Cultural reference and mood board research",
+          "description": "Curate a broad set of cultural references — music, fashion, art, publishing — that align with the underground, credible, switched-on tone. Present as a visual stimulus deck.",
+          "role": "Designer",
+          "estimated_hours": 8,
+          "order_index": 3
+        },
+        {
+          "title": "Brand strategy document",
+          "description": "Synthesise workshop outputs, audit findings, and persona work into a concise brand strategy document covering positioning statement, tone of voice principles, and creative direction pillars.",
+          "role": "Strategist",
+          "estimated_hours": 10,
+          "order_index": 4
+        },
+        {
+          "title": "Strategy presentation and client sign-off",
+          "description": "Present brand strategy and mood boards to Vanta Studio stakeholders. Gather feedback, resolve open questions, and obtain written sign-off before proceeding to creative development.",
+          "role": "Creative Director",
+          "estimated_hours": 4,
+          "order_index": 5
+        }
+      ]
+    },
+    {
+      "name": "Visual Identity Design",
+      "description": "Develop the full visual identity system including logo, typography, colour palette, graphic language, and supporting assets. Iterate through two rounds of client feedback.",
+      "order_index": 1,
+      "duration_days": 18,
+      "tasks": [
+        {
+          "title": "Logo concept development — three directions",
+          "description": "Design three distinct logo concepts, each rooted in a different creative rationale derived from the approved strategy. Include wordmark, symbol, and lockup variations for each direction.",
+          "role": "Designer",
+          "estimated_hours": 24,
+          "order_index": 0
+        },
+        {
+          "title": "Logo presentation and feedback round 1",
+          "description": "Present three logo directions to client with rationale for each. Facilitate structured feedback session and document preferred direction and required refinements.",
+          "role": "Creative Director",
+          "estimated_hours": 4,
+          "order_index": 1
+        },
+        {
+          "title": "Logo refinement and finalisation",
+          "description": "Refine the chosen logo direction based on client feedback. Develop full suite: primary logo, secondary lockup, monogram/icon, reversed and mono versions.",
+          "role": "Designer",
+          "estimated_hours": 14,
+          "order_index": 2
+        },
+        {
+          "title": "Colour palette and typography system",
+          "description": "Define primary and secondary colour palettes with accessibility ratios documented. Select and license typefaces (display, body, UI) that reinforce the underground-credible tone.",
+          "role": "Designer",
+          "estimated_hours": 10,
+          "order_index": 3
+        },
+        {
+          "title": "Graphic language and texture system",
+          "description": "Develop a supporting graphic language — patterns, textures, compositional rules, photographic art direction guidelines — that extends the identity beyond the logo.",
+          "role": "Designer",
+          "estimated_hours": 16,
+          "order_index": 4
+        },
+        {
+          "title": "Identity applied mockups",
+          "description": "Produce 8–10 high-quality applied mockups showing the identity across realistic touchpoints: merch, business cards, social headers, signage, and digital screens.",
+          "role": "Designer",
+          "estimated_hours": 12,
+          "order_index": 5
+        },
+        {
+          "title": "Client review and feedback round 2",
+          "description": "Present full identity system with applied mockups. Collect consolidated feedback and obtain sign-off on visual identity before brand guidelines production begins.",
+          "role": "Creative Director",
+          "estimated_hours": 3,
+          "order_index": 6
+        }
+      ]
+    },
+    {
+      "name": "Brand Guidelines Production",
+      "description": "Codify the approved visual identity into a comprehensive, usable brand guidelines document that Vanta Studio and future partners can apply independently.",
+      "order_index": 2,
+      "duration_days": 8,
+      "tasks": [
+        {
+          "title": "Brand guidelines document design",
+          "description": "Design a polished, on-brand PDF guidelines document covering: brand story, logo usage rules, colour system, typography, graphic language, photography direction, tone of voice, and do/don't examples.",
+          "role": "Designer",
+          "estimated_hours": 20,
+          "order_index": 0
+        },
+        {
+          "title": "Tone of voice and copy guidelines",
+          "description": "Write tone of voice guidelines including brand vocabulary, example copy for key contexts (artist pitches, social captions, press statements), and words to avoid.",
+          "role": "Copywriter",
+          "estimated_hours": 10,
+          "order_index": 1
+        },
+        {
+          "title": "Asset export and file organisation",
+          "description": "Export all logo files in required formats (SVG, PNG, EPS, PDF) across colour variants. Organise into a clearly labelled asset library with a readme file.",
+          "role": "Designer",
+          "estimated_hours": 6,
+          "order_index": 2
+        },
+        {
+          "title": "Guidelines review and client handover",
+          "description": "Share draft guidelines with client for review. Incorporate final amends and deliver completed guidelines document and asset library.",
+          "role": "Creative Director",
+          "estimated_hours": 3,
+          "order_index": 3
+        }
+      ]
+    },
+    {
+      "name": "Launch Campaign — Instagram & LinkedIn",
+      "description": "Conceive and produce a phased social media launch campaign across Instagram and LinkedIn, designed to build anticipation and establish credibility with artists and industry partners respectively.",
+      "order_index": 3,
+      "duration_days": 14,
+      "tasks": [
+        {
+          "title": "Campaign strategy and content plan",
+          "description": "Define campaign narrative arc, phasing (teaser, launch, sustain), platform-specific strategies for Instagram and LinkedIn, posting cadence, and KPIs. Produce a written campaign brief.",
+          "role": "Strategist",
+          "estimated_hours": 10,
+          "order_index": 0
+        },
+        {
+          "title": "Campaign copywriting — all posts",
+          "description": "Write copy for all campaign posts across both platforms: teaser phase (6 posts), launch phase (10 posts), sustain phase (8 posts). Adapt tone for Instagram vs LinkedIn audiences.",
+          "role": "Copywriter",
+          "estimated_hours": 16,
+          "order_index": 1
+        },
+        {
+          "title": "Instagram content design — static and carousel posts",
+          "description": "Design all Instagram static and carousel post assets for teaser, launch, and sustain phases. Ensure visual consistency with brand identity while optimising for platform native formats.",
+          "role": "Designer",
+          "estimated_hours": 20,
+          "order_index": 2
+        },
+        {
+          "title": "Instagram Stories and Reels templates",
+          "description": "Design a set of 6 animated Stories templates and 2 Reels intro/outro motion graphics that Vanta Studio can reuse post-launch. Deliver as editable After Effects or Canva files.",
+          "role": "Designer",
+          "estimated_hours": 16,
+          "order_index": 3
+        },
+        {
+          "title": "LinkedIn content design — posts and banners",
+          "description": "Design LinkedIn post assets and profile/company page banners. Adapt visual language to feel credible and professional without losing the underground edge.",
+          "role": "Designer",
+          "estimated_hours": 10,
+          "order_index": 4
+        },
+        {
+          "title": "Campaign content review and client approval",
+          "description": "Present full campaign content plan, copy, and designed assets to client. Gather feedback, make revisions, and obtain sign-off on all content before scheduling.",
+          "role": "Creative Director",
+          "estimated_hours": 4,
+          "order_index": 5
+        },
+        {
+          "title": "Content scheduling and launch support",
+          "description": "Schedule all approved content using a social media management tool. Provide Vanta Studio with a content calendar and briefing on how to manage the sustain phase independently.",
+          "role": "PM",
+          "estimated_hours": 6,
+          "order_index": 6
+        }
+      ]
+    },
+    {
+      "name": "Press Kit Design",
+      "description": "Design a high-impact digital press kit that Vanta Studio can share with journalists, labels, bookers, and potential artist signings to establish immediate credibility.",
+      "order_index": 4,
+      "duration_days": 8,
+      "tasks": [
+        {
+          "title": "Press kit content planning and copywriting",
+          "description": "Write all press kit copy: company overview, mission statement, management philosophy, genre focus areas, team bios, and contact information. Align with approved tone of voice.",
+          "role": "Copywriter",
+          "estimated_hours": 10,
+          "order_index": 0
+        },
+        {
+          "title": "Press kit layout and design",
+          "description": "Design a multi-page digital press kit (PDF, 8–12 pages) that is visually striking and on-brand. Include designed sections for company story, services, team, and contact.",
+          "role": "Designer",
+          "estimated_hours": 16,
+          "order_index": 1
+        },
+        {
+          "title": "Press kit review and finalisation",
+          "description": "Share draft press kit with client for review. Incorporate feedback and deliver final press kit as an interactive PDF and a print-ready PDF.",
+          "role": "Creative Director",
+          "estimated_hours": 3,
+          "order_index": 2
+        }
+      ]
+    },
+    {
+      "name": "One-Page Website",
+      "description": "Design and develop a single-page website that serves as the primary digital home for the management arm — credible, fast, and visually distinctive.",
+      "order_index": 5,
+      "duration_days": 14,
+      "tasks": [
+        {
+          "title": "Website content and copy",
+          "description": "Write all website copy: hero statement, about section, services/approach, roster teaser, and contact/enquiry section. Optimise for both artist and industry partner audiences.",
+          "role": "Copywriter",
+          "estimated_hours": 8,
+          "order_index": 0
+        },
+        {
+          "title": "Website wireframe and UX layout",
+          "description": "Produce a detailed wireframe for the one-page site covering scroll flow, section hierarchy, and mobile responsiveness. Present to client for structural approval before visual design.",
+          "role": "Designer",
+          "estimated_hours": 8,
+          "order_index": 1
+        },
+        {
+          "title": "Website visual design — desktop and mobile",
+          "description": "Design high-fidelity mockups for desktop and mobile breakpoints. Apply full brand identity system. Include micro-interaction and animation notes for developer handover.",
+          "role": "Designer",
+          "estimated_hours": 18,
+          "order_index": 2
+        },
+        {
+          "title": "Website design review and client approval",
+          "description": "Present desktop and mobile designs to client. Collect feedback, make revisions, and obtain sign-off before development begins.",
+          "role": "Creative Director",
+          "estimated_hours": 3,
+          "order_index": 3
+        },
+        {
+          "title": "Website development and build",
+          "description": "Develop the approved one-page site. Recommended stack: Webflow or custom HTML/CSS/JS for performance and design fidelity. Implement animations, contact form, and SEO basics.",
+          "role": "Developer",
+          "estimated_hours": 30,
+          "order_index": 4
+        },
+        {
+          "title": "QA testing — cross-browser and mobile",
+          "description": "Test the built site across Chrome, Safari, Firefox, and Edge on desktop and iOS/Android mobile. Document and fix all bugs before client review.",
+          "role": "Developer",
+          "estimated_hours": 8,
+          "order_index": 5
+        },
+        {
+          "title": "Client UAT and final amends",
+          "description": "Share staging site with client for user acceptance testing. Collect consolidated feedback, implement final amends, and prepare for live deployment.",
+          "role": "PM",
+          "estimated_hours": 4,
+          "order_index": 6
+        },
+        {
+          "title": "Domain setup, hosting, and go-live",
+          "description": "Configure domain, hosting environment, and SSL. Deploy site to production. Confirm all links, forms, and analytics tracking are functioning correctly.",
+          "role": "Developer",
+          "estimated_hours": 4,
+          "order_index": 7
+        }
+      ]
+    },
+    {
+      "name": "Project Management & Coordination",
+      "description": "Ongoing project management across all phases to ensure on-time delivery, budget adherence, clear communication, and quality control throughout the 10-week engagement.",
+      "order_index": 6,
+      "duration_days": 70,
+      "tasks": [
+        {
+          "title": "Project setup and tooling",
+          "description": "Set up project management workspace (e.g. Notion or Linear), shared file storage (Google Drive or Dropbox), communication channels, and a master project timeline with milestones.",
+          "role": "PM",
+          "estimated_hours": 4,
+          "order_index": 0
+        },
+        {
+          "title": "Weekly status reporting",
+          "description": "Produce and distribute a concise weekly status report to client and internal team covering progress, upcoming milestones, blockers, and budget tracking. 10 reports total.",
+          "role": "PM",
+          "estimated_hours": 10,
+          "order_index": 1
+        },
+        {
+          "title": "Budget tracking and reconciliation",
+          "description": "Maintain a live budget tracker throughout the project. Flag any scope creep or budget risk to Creative Director immediately. Produce final budget reconciliation at project close.",
+          "role": "PM",
+          "estimated_hours": 8,
+          "order_index": 2
+        },
+        {
+          "title": "Final project retrospective and handover documentation",
+          "description": "Conduct an internal retrospective on project delivery. Produce a client handover document summarising all delivered assets, login credentials, third-party licences, and recommended next steps.",
+          "role": "PM",
+          "estimated_hours": 5,
+          "order_index": 3
+        
+
+=== PARSE ERROR ===
+JSON.parse failed: Expected ',' or '}' after property value in JSON at position 17161 (line 330 column 27)
